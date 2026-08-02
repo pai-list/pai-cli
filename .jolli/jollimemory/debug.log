@@ -1,0 +1,8 @@
+[2026-07-18T04:55:48.119Z] INFO  [StorageFactory] [trace=a1d27ecbcdba8deb17f6f53394c82e36] Storage mode: dual-write (primary=orphan, shadow=folder)
+[2026-07-18T04:55:48.124Z] INFO  [McpServer] [trace=a1d27ecbcdba8deb17f6f53394c82e36] MCP server connected over stdio (cwd=/Users/cryptojoker710/pai-cli)
+[2026-07-18T04:58:07.382Z] INFO  [StorageFactory] [trace=23eed29c9ad05d09631b8f1fb5bcb8f0] StorageFactory.create: storageMode=dual-write, projectPath=/Users/cryptojoker710/pai-cli
+[2026-07-18T04:58:07.629Z] INFO  [StorageFactory] [trace=23eed29c9ad05d09631b8f1fb5bcb8f0] Storage mode: dual-write (primary=orphan, shadow=folder)
+[2026-07-18T04:58:07.636Z] INFO  [McpServer] [trace=23eed29c9ad05d09631b8f1fb5bcb8f0] MCP server connected over stdio (cwd=/Users/cryptojoker710/pai-cli)
+[2026-07-18T04:59:10.361Z] INFO  [StorageFactory] [trace=938c90ca836cba57908dd96395ce4abf] StorageFactory.create: storageMode=dual-write, projectPath=/Users/cryptojoker710/pai-cli
+[2026-07-18T04:59:10.731Z] INFO  [StorageFactory] [trace=938c90ca836cba57908dd96395ce4abf] Storage mode: dual-write (primary=orphan, shadow=folder)
+[2026-07-18T04:59:10.739Z] INFO  [McpServer] [trace=938c90ca836cba57908dd96395ce4abf] MCP server connected over stdio (cwd=/Users/cryptojoker710/pai-cli)
