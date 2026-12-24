@@ -21,7 +21,8 @@
     "test": "vitest run",
     "typecheck": "tsc --noEmit"
   },
-  "main": "index.js",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/pai-list/pai-cli.git"
